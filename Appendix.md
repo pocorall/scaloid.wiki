@@ -1,5 +1,7 @@
-* [Roadmap](#roadmap)
-* [Why Scala rather than Xtend?](#xtend)
+* [Roadmap](#wiki-roadmap)
+* [Why Scala rather than Xtend?](#wiki-xtend)
+* [Why Scala rather than JRuby?](#wiki-jruby)
+* [FAQs about Scala on Android](#wiki-faq)
 
 <a name="roadmap"></a>
 ## Roadmap
@@ -46,7 +48,7 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Traits** <br/>
   Many useful features such as [automatic unregistering receivers](#trait-unregisterreceiverservice) are implemented as traits which permits multiple inheritance.
 
-
+<a name="jruby"></a>
 ## Why Scala rather than JRuby?
 
 * **Type-safety**
@@ -54,6 +56,7 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
+  <a name="faq"></a>
 ## FAQs about Scala on Android
 
 Because programming in Scala on Android is not a widely known practice yet, many people asks me basic questions about it. Here are some frequently asked questions:
