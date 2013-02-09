@@ -8,7 +8,7 @@
 
 
 ## [[Appendix]]
--   [[Roadmap|Appendix#Roadmap]]
--   [[Why Scala rather than Xtend?]]
+-   [[Roadmap|Appendix#roadmap]]
+-   [[Why Scala rather than Xtend?|Appendix#xtend]]
 -   [[Why Scala rather than JRuby?]]
 -   [[FAQs about Scala on Android]]

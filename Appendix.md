@@ -1,6 +1,8 @@
-## Appendix
+* [Roadmap](#roadmap)
+* [Why Scala rather than Xtend?](#xtend)
 
-### Roadmap
+<a name="roadmap"></a>
+## Roadmap
 
 * **Cover full Android API versions** <br/>
   Currently, only API level 8 is supported. Scaloid may not be compiled with below that API level, and new features introduced above that level are not covered.
@@ -25,7 +27,8 @@
   Including Google Cloud Messaging (GCM)
 * **iOS?**
 
-### Why Scala rather than Xtend?
+<a name="xtend"></a>
+## Why Scala rather than Xtend?
 
 Xtend natively supports 1) converting Java bean style getter/setters into the assignment style 2) automatically shorten the clutters when calling one-method callback interface by converting it into closure-like style. Because these are language features, Xtend users can enjoy these features without any wrapper library. We hope that Scala also adopt these benefits soon.
 
@@ -44,14 +47,14 @@ However, We think that Scala is a better alternative for Android platform, becau
   Many useful features such as [automatic unregistering receivers](#trait-unregisterreceiverservice) are implemented as traits which permits multiple inheritance.
 
 
-### Why Scala rather than JRuby?
+## Why Scala rather than JRuby?
 
 * **Type-safety**
 
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
-### FAQs about Scala on Android
+## FAQs about Scala on Android
 
 Because programming in Scala on Android is not a widely known practice yet, many people asks me basic questions about it. Here are some frequently asked questions:
 
