@@ -56,7 +56,7 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
-  <a name="faq"></a>
+<a name="faq"></a>
 ## FAQs about Scala on Android
 
 Because programming in Scala on Android is not a widely known practice yet, many people asks me basic questions about it. Here are some frequently asked questions:
