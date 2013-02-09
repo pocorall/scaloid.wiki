@@ -1,6 +1,7 @@
 # Table of Contents
 - [Home](https://github.com/pocorall/scaloid)
 - [Blog](http://blog.scaloid.org)
+- [Forum](https://groups.google.com/forum/?fromgroups#!forum/scaloid-user)
 - [Demo](https://github.com/pocorall/scaloid-apidemos)
 - [Layout converter](http://layout.scaloid.org)
 
