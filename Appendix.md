@@ -1,7 +1,7 @@
-* [Roadmap](#wiki-roadmap)
-* [Why Scala rather than Xtend?](#wiki-xtend)
-* [Why Scala rather than JRuby?](#wiki-jruby)
-* [FAQs about Scala on Android](#wiki-faq)
+- [[Roadmap|Appendix#wiki-roadmap]]
+- [[Why Scala rather than Xtend?|Appendix#wiki-xtend]]
+- [[Why Scala rather than JRuby?|Appendix#wiki-jruby]]
+- [[FAQs about Scala on Android|Appendix#wiki-faq]]
 
 <a name="roadmap"></a>
 ## Roadmap

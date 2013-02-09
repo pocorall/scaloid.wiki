@@ -1,1 +1,1 @@
-# Select a page in the sidebar ->
+# Select a page in the sidebar -&gt;
