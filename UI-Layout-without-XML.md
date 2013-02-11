@@ -24,10 +24,10 @@ Android SDK leverages XML to build UI layouts. However, XML is considered still 
             android:layout_height="wrap_content">
         <Button android:text="Help" android:id="@+id/help"
                 android:layout_width="match_parent" 
-				android:layout_height="wrap_content"/>
+                android:layout_height="wrap_content"/>
         <Button android:text="Sign up" android:id="@+id/signup"
                 android:layout_width="match_parent" 
-				android:layout_height="wrap_content"/>
+                android:layout_height="wrap_content"/>
     </LinearLayout>
 </LinearLayout>
 ```
