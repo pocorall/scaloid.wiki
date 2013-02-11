@@ -1,1 +1,57 @@
-# Select a page in the sidebar -&gt;
+Scaloid is a library that simplifies your Android code. It makes your code easy to understand and maintain by [leveraging Scala language](#faqs-about-scala-on-android).
+
+For example, the code block shown below:
+
+```scala
+val button = new Button(context)
+button.setText("Greet")
+button.setOnClickListener(new OnClickListener() {
+  def onClick(v: View) {
+    Toast.makeText(context, "Hello!", Toast.LENGTH_SHORT).show()
+  }
+})
+layout.addView(button)
+```
+
+is reduced to:
+
+```scala
+SButton("Greet", toast("Hello!"))
+```  
+
+
+### Benefits
+ * **Write elegant Android software**<br/>
+   Scaloid provides a concise and type-safe way of writing Android application.
+ * **Simple to use**<br/>
+   Check our [quick start guide](#quick-start)
+ * **Compatible with your legacy code**<br/>
+   You can use both Scaloid and plain-old Java Android API. You can gradually improve your legacy code.
+ * **Maintained actively**<br/>
+   Scaloid is a [dogfooding](http://en.wikipedia.org/wiki/Eating_your_own_dog_food) software. This is originally created to be used for [my own](https://play.google.com/store/apps/details?id=com.soundcorset.client.android) [Android apps](https://play.google.com/store/apps/details?id=com.tocplus.client.android).
+
+### Demos
+
+If you want to see how Scaloid can be used in action, check a [Scala port of apidemos app](https://github.com/pocorall/scaloid-apidemos).
+
+##### Need help using Scala language on your Android project?
+
+There is an out-of-the-box solution. Just [fork this project](https://github.com/rohansingh/android-scala-test) and start your Scala-Android app.
+
+ * [FAQs about Scala on Android](#faqs-about-scala-on-android)
+
+## Features
+
+ * [UI Layout without XML](#ui-layout-without-xml)
+   * [Layout context](#layout-context)
+   * [Styles for programmers](#styles-for-programmers)
+ * [Implicit conversions](#implicit-conversions)
+ * [Shorter representation without context object](#context-as-an-implicit-parameter)
+ * [Shorter listeners](#enriched-implicit-classes)
+ * [Asynchronous processing](#asynchronous-task-processing)
+ * [Smarter logging](#logging)
+ * [Improved getters/setters](#scala-getters-and-setters)
+ * [Concise dialog builder](#class-alertdialogbuilder)
+
+...and many other things! Check the [official Scaloid blog](http://blog.scaloid.org) for news and announcements.
+

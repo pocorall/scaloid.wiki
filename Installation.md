@@ -5,7 +5,7 @@
 <a name="start"></a>
 ## Quick start
 
- 1. [Import Scaloid to your project](#import-it-to-your-project)
+ 1. [Import Scaloid to your project](#wiki-import)
  1. Declare `import org.scaloid.common._` in your code.
  1. Modify the signature of your classes
   * If your class inherits `Activity`, change it to `SActivity`
