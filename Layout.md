@@ -47,7 +47,7 @@ new SVerticalLayout {
     SButton("Sign up")
   }
 }.padding(20 dip)
-```    
+```
 
 The layout description shown above is highly programmable. You can easily wire your logic into the layout:
 
@@ -87,7 +87,7 @@ LinearLayout.LayoutParams params = new LinearLayout.LayoutParams();
 params.weight = 1.0f;  // sets some value
 button.setLayoutParams(params);
 layout.addView(button);
-```  
+```
 
 Because the button is appended into the `LinearLayout`, the layout parameter must be `LinearLayout.LayoutParams`, otherwise a ___runtime error___ might be occurred. Meanwhile, Scaloid eliminate this burden, while still preserving rigorous typing of `LayoutParams`. The code shown below is equivalent to the previous Java code:
 
@@ -95,7 +95,7 @@ Because the button is appended into the `LinearLayout`, the layout parameter mus
 val layout = new SLinearLayout {
   SButton("Click").<<.Weight(1.0f).>>
 }
-```    
+```
 
 In the anonymous constructor of 'SLinearLayout', Scaloid provides an implicit function called "layout context". This affects a return type of the method `<<` defined in the class `SButton`. 
 If we use `SFrameLayout` as a layout context, the method `<<` returns `FrameLayout.LayoutParams`, which does not have `Weight` method. Therefore, the code below results a ___syntax error___.
@@ -104,7 +104,7 @@ If we use `SFrameLayout` as a layout context, the method `<<` returns `FrameLayo
 val layout = new SFrameLayout {
   SButton("Click").<<.Weight(1.0f).>>   // Syntax error on Weight()
 }
-```    
+```
 
 Compared with XML layout description, Scaloid layout is simple and type-safe.
 
@@ -112,7 +112,7 @@ The method `<<` is overloaded with parameters `<<(width:Int, height:Int)` which 
 
 ```scala
 SButton("Click").<<(40 dip, WRAP_CONTENT)
-```    
+```
 
 #### Operator `new` and method `apply`
 
@@ -129,7 +129,7 @@ override def onCreate(savedInstanceState: Bundle) {
   // ...
 }
 // ... uses the button somewhere in other methods (e.g. changing text or adding listeners)
-```  
+```
 
 [Prefixed classes](#prefixed-classes) in Scaloid (e.g. `SButton`) have a companion object that implements `apply` methods that create a new component. These methods also append the component to the layout context that enclose the component. 
 Therefore, the code block from the above example:
@@ -137,13 +137,13 @@ Therefore, the code block from the above example:
 ```scala
 button = new SButton() text "Click"
 this += button
-```    
+```
 
 is equivalent to:
 
 ```scala
 button = SButton("Click")
-```    
+```
 
 Because the `apply` methods access to the layout context, it cannot be called outside of the layout context. 
 In this case, use the `new` operator instead.
@@ -154,13 +154,13 @@ As we noted, the method `<<` returns an object which is a type of `ViewGroup.Lay
 
 ```scala
 val params = SButton("Click").<<   // type LayoutParams
-```    
+```
 
 This class provides some setters for chaining:
 
 ```scala
 val params = SButton("Click").<<.marginBottom(100).marginLeft(10)   // type LayoutParams
-```    
+```
 
 if we want use the `SButton` object again, Scaloid provides `>>` method returning back to the object:
 
@@ -192,19 +192,19 @@ This is a very frequently used idiom. Therefore we provide further shorthand:
 
 ```scala
 SButton("Click").<<.fill
-```    
+```
 
 If you want the `View` element to be wrapped,
 
 ```scala
 SButton("Click").<<(WRAP_CONTENT, WRAP_CONTENT)
-```    
+```
 
 This is also shortened as:
 
 ```scala
 SButton("Click").<<.wrap
-```    
+```
 
 
 #### Naming conventions
@@ -219,7 +219,7 @@ For example:
 new SRelativeLayout {
   STextView("hello").<<.centerHorizontal.alignParentBottom.>>
 }
-```    
+```
 
 Scaloid omits unnecessary `="true"` for the attribute `centerHorizontal`. Equivalent XML layout description for `TextView` is:
 
@@ -231,13 +231,13 @@ Scaloid omits unnecessary `="true"` for the attribute `centerHorizontal`. Equiva
     android:layout_centerHorizontal="true"
     android:layout_alignParentBottom="true"
     android:text="hello"/>
-```    
+```
 
 For layout methods named with four directions (e.g. `...Top`, `...Right`, `...Bottom` and `...Left`), Scaloid provides additional methods that specifies all properties at once. For example, Because Android XML layout defines `margin...` properties(`marginTop(v:Int)`, `marginRight(v:Int)`, `marginBottom(v:Int)` and `marginLeft(v:Int)`), Scaloid provides additional `margin(top:Int, right:Int, bottom:Int, left:Int)` and `margin(amount:Int)` methods that can be used as:
 
 ```scala
 STextView("hello").<<.margin(5 dip, 10 dip, 5 dip, 10 dip)
-```    
+```
 
 or
 
@@ -261,7 +261,7 @@ SButton("first").textSize(20 dip).<<.margin(5 dip).>>
 SButton("prev").textSize(20 dip).<<.margin(5 dip).>>
 SButton("next").textSize(20 dip).<<.margin(5 dip).>>
 SButton("last").textSize(20 dip).<<.margin(5 dip).>>
-```  
+```
 
 Then we can define a function that applies these properties:
 
@@ -271,7 +271,7 @@ myStyle(SButton("first"))
 myStyle(SButton("prev"))
 myStyle(SButton("next"))
 myStyle(SButton("last"))
-```  
+```
 
 Still not satisfying? Here we have a shorter one:
 
@@ -295,7 +295,7 @@ SButton("first")
 SButton("prev")
 SButton("next")
 SButton("last")
-``` 
+```
 
 Note that individually applying `myStyle` is reduced. Let us see another example:
 
@@ -311,7 +311,7 @@ STextView("Me too")
 STextView("I am taller than you").textSize(15 dip) // overriding
 SEditText("Yellow input field")
 SButton("Red alert!")
-``` 
+```
   
 Similar to CSS, you can assign different styles for each classes using Scala pattern matching. 
 Unlike Android XML styles or even CSS, Scaloid can assign some actions to the component (see `onclick(toast(...))`), or can do anything that you imagine. 
