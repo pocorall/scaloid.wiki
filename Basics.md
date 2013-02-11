@@ -6,19 +6,19 @@ Scaloid employs several implicit conversions. Some of the available implicit con
 
 ```scala
 String => Uri
-```    
+```
 
 The functions such as [play ringtones](#play-ringtones) `play()` or [open URIs](#open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
 
 ```scala
 play("content://media/internal/audio/media/50")
-```    
+```
 
 , open a URI:
 
 ```scala
 openUri("http://scaloid.org")
-```    
+```
 
 , or wherever you want.
 
@@ -59,13 +59,13 @@ def alert(titleId:CharSequence, textId:Int)(implicit context:Context) = {
 }
 
 def alert(title:CharSequence, text:CharSequence) = ...
-```    
+```
 
 This is not a smart way. Write just one method that defines the logic:
 
 ```scala
 def alert(title:CharSequence, text:CharSequence) = ...
-```    
+```
 
 Then Scaloid implicit conversions will take care about these resource type conversions.
 
@@ -77,14 +77,14 @@ Units `dip` and `sp` can be converted into the pixel unit.
 ```scala
 val inPixel:Int = (32 dip)
 val inPixel2:Int = (22 sp)
-```  
+```
 
 
 ##### Runnable
 
 ```scala
 ( => Any) => Runnable
-```  
+```
 
 `Runnable` also covered with [rich](#rich-classes) and [prefixed classes](#prefixed-classes).
 
@@ -103,7 +103,7 @@ Many methods in the Android API require an instance of a class `Context`. Provid
 
 ```scala
 implicit val ctx = ...
-```    
+```
 
 or just extend trait `SContext`, which defines it for you. Then the code that required `Context` becomes much simpler, for example:
 
@@ -112,7 +112,7 @@ or just extend trait `SContext`, which defines it for you. Then the code that re
 
 ```scala
 new Intent(context, classOf[MyActivity])
-```    
+```
 
 is reduced to:
 
@@ -223,13 +223,13 @@ Getting system service objects become much simpler. The following legacy code:
 ```scala
 val vibrator = context.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
 vibrator.vibrate(500)
-```    
+```
 
 is reduced to:
 
 ```scala
 vibrator.vibrate(500)
-```    
+```
 
 Under the hood, Scaloid defines a function `vibrator` like this:
 
@@ -255,13 +255,13 @@ find[Button](R.id.search).setOnClickListener(new View.OnClickListener {
     openUri("http://scaloid.org")
   }
 })
-```  
+```
 
 Scaloid provides a shortcut that dramatically reduces the length of the code:
 
 ```scala
 find[Button](R.id.search).onClick(openUri("http://scaloid.org"))
-```    
+```
 
 All other listener-appending methods such as `.onKey()`, `.onLongClick()`, and `.onTouch()` are defined.
 
@@ -285,7 +285,7 @@ Methods `beforeTextChanged()`, `onTextChanged()`, and `afterTextChanged()` are d
 
 ```scala
 inputField.beforeTextChanged(saveTextStatus())
-```    
+```
 
 is equivalent to:
 
@@ -299,13 +299,13 @@ inputField.addTextChangedListener(new TextWatcher {
 
   def afterTextChanged(p1: Editable) {}
 })
-```    
+```
 
 Also, we override `beforeTextChanged()` with full parameters defined in the original listener:
 
 ```scala
 inputField.beforeTextChanged((s:CharSequence, _:Int, _:Int) => saveText(s))
-```    
+```
 
 Other listeners in Android API can also be accessed in this way.
 ## Asynchronous task processing
@@ -322,7 +322,7 @@ activity.runOnUiThread {
     }
   }
 }
-```    
+```
 
 In Scaloid, use it like this:
 
@@ -342,7 +342,7 @@ new AsyncTask[String, Void, String] {
     alert("Done!", result)
   }
 }.execute("param")
-```    
+```
 
 Using `runOnUiThread` and importing `scala.concurrent.ops._`, the asynchronous job shown above can be rewritten like this:
 
@@ -351,7 +351,7 @@ spawn {
   val result = doAJobTakeSomeTime(params)
   runOnUiThread(alert("Done!", result))
 }
-```  
+```
 
 When you don't want to build sophisticate UI interactions, but just want to display something by calling a single Scaloid method (e.g. `alert`, `toast`, and `spinnerDialog`), Scaloid handles `runOnUiThread` for you. Therefore, the code block shown above is reduced to:
 
@@ -359,7 +359,7 @@ When you don't want to build sophisticate UI interactions, but just want to disp
 spawn {
   alert("Done!", doAJobTakeSomeTime(params))
 }
-```  
+```
 
 It is a great win as it exposes your idea clearly.
 
@@ -393,21 +393,21 @@ Trait `SContext` includes several shortcuts for frequently used android idioms, 
 ```scala
 startService(new Intent(context, classOf[MyService]))
 stopService(new Intent(context, classOf[MyService]))
-```    
+```
 
 is reduced to:
 
 ```scala
 startService[MyService]
 stopService[MyService]
-```    
+```
 
 
 ##### Starting activity
 
 ```scala
 startActivity(new Intent(context, classOf[MyActivity]))
-```    
+```
 
 is reduced to:
 
@@ -422,13 +422,13 @@ Instead of
 
 ```scala
 findViewById(R.id.login).asInstanceOf[Button]
-```    
+```
 
 use a shorthand:
 
 ```scala
 find[Button](R.id.login)
-```    
+```
 
 Although we provide this shorthand, Scaloid recommends [programmatically laying out UI, not with XML](#ui-layout-without-xml).
 
@@ -484,13 +484,13 @@ Unlike other logging frameworks, Android Logging API requires a `String` tag for
 
 ```scala
 implicit val tag = LoggerTag("MyAppTag")
-```    
+```
 
 or, extend trait `TagUtil` or `SContext` which defines the tag by default. Then you can simply log like this:
 
 ```scala
 warn("Something happened!")
-```  
+```
 
 Other functions for every log level (`verbose()`, `debug()`, `info()`, `warn()`, `error()` and `wtf()`) are available.
 
@@ -503,7 +503,7 @@ A `String` parameter passed with `info()` is a lazy argument, so it is evaluated
 ```scala
 val tag = "MyAppTag"
 if(Log.isLoggable(tag, Log.INFO)) Log.i(tag, "hello " + world)
-```  
+```
 
 
 ## Scala getters and setters
@@ -522,7 +522,7 @@ new TextView(context) {
   setText("Hello")
   setTextSize(15)
 }
-```  
+```
 
 that of Scala style clearly reveals the nature of the operations as shown below:
 
@@ -531,13 +531,13 @@ new STextView {
   text = "Hello"
   textSize = 15
 }
-```  
+```
 
 Or, you can also chain the setters:
 
 ```scala
 new STextView text "Hello" textSize 15
-```    
+```
 
 which is a syntactic sugar for:
 
@@ -564,14 +564,14 @@ public View getGroupView(int groupPosition, boolean isExpanded, View convertView
   textView.setText(getGroup(groupPosition).toString());
   return textView;
 }
-```    
+```
 
 is reduced to:
 
 ```scala
 def getGroupView(groupPosition: Int, isExpanded: Boolean, convertView: View, parent: ViewGroup): View =
   getGenericView.text = getGroup(groupPosition).toString
-```      
+```
 
 <sub>**Design considerations on returning values:** In C or Java, the assignment operator `=` returns a right hand side object. However, chaining assignment operator is very rarely used in these languages. Assigning the same value to multiple variables might means that your code is badly designed (except some context such as involving intensive mathematical computations). However, in Scala DSLs, setters return a left hand side object, and chaining setters are more frequent. For example:</sub>
 
@@ -592,7 +592,7 @@ However, if you use it in constructors, the compiler will not find the correct i
 def getInstance = new TextView(context) {
   text = "Hello"    // Compilation Error.
 }
-```  
+```
 
 Therefore, we extended Android classes with the same name prefixed with the 'S' character:
 
@@ -703,7 +703,8 @@ Then the plain-old Android code is consisted of a chunk of XML and its wiring:
 	android:textSize="25 dip" />
 ```
 ```scala
-val adapter = new ArrayAdapter(context, android.R.layout.simple_spinner_item, Array("One", "Two", "Three"))
+val adapter = new ArrayAdapter(context, android.R.layout.simple_spinner_item, 
+                               Array("One", "Two", "Three"))
 adapter.setDropDownViewResource(R.layout.spinner_dropdown)
 ```
 
