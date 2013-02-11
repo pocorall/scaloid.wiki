@@ -5,6 +5,10 @@
 - [Demo](https://github.com/pocorall/scaloid-apidemos)
 - [Layout converter](http://layout.scaloid.org)
 
+## [[UI Layout|Layout]]
+
+## [[Implicit conversions|Conversion]]
+
 ## [[Installation]]
 - [[Quick start|Installation#wiki-start]]
 - [[Import scaloid to your project|Installation#wiki-import]]

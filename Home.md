@@ -1,4 +1,4 @@
-Scaloid is a library that simplifies your Android code. It makes your code easy to understand and maintain by [leveraging Scala language](#faqs-about-scala-on-android).
+Scaloid is a library that simplifies your Android code. It makes your code easy to understand and maintain by [[leveraging Scala language|Appendix#wiki-faq]].
 
 For example, the code block shown below:
 
@@ -24,7 +24,7 @@ SButton("Greet", toast("Hello!"))
  * **Write elegant Android software**<br/>
    Scaloid provides a concise and type-safe way of writing Android application.
  * **Simple to use**<br/>
-   Check our [quick start guide](#quick-start)
+   Check our [[quick start guide|Installation#wiki-start]]
  * **Compatible with your legacy code**<br/>
    You can use both Scaloid and plain-old Java Android API. You can gradually improve your legacy code.
  * **Maintained actively**<br/>
@@ -38,7 +38,7 @@ If you want to see how Scaloid can be used in action, check a [Scala port of api
 
 There is an out-of-the-box solution. Just [fork this project](https://github.com/rohansingh/android-scala-test) and start your Scala-Android app.
 
- * [FAQs about Scala on Android](#faqs-about-scala-on-android)
+ * [[FAQs about Scala on Android|Appendix#wiki-faq]]
 
 ## Features
 
@@ -55,3 +55,20 @@ There is an out-of-the-box solution. Just [fork this project](https://github.com
 
 ...and many other things! Check the [official Scaloid blog](http://blog.scaloid.org) for news and announcements.
 
+
+## Let's make it together!
+
+This project is in its early stages, and I will grow it constantly. If you have any idea to improve Scaloid, feel free to open issues or post patches.
+
+Check the [official Scaloid blog](http://blog.scaloid.org) for news and announcements.
+
+### License
+
+This software is licensed under the [Apache 2 license](http://www.apache.org/licenses/LICENSE-2.0.html).
+
+### List of projects using Scaloid
+
+
+* [Soundcorset metronome & tuner](http://blog.scaloid.org/2013/01/scaloid-powered-soundcorset-metronome.html)
+
+<sub>**Share your experience of using Scaloid** by blogging about it and let me know the URL of the post and the name of your Android application via pocorall@gmail.com. Then I will add a link to your post here.</sub>
