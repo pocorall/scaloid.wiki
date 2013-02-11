@@ -122,7 +122,7 @@ Usually, `View` components are referenced multiple times in an `Activity`. For e
 
 ```scala
 var button: SButton = null
-override def onCreate(savedInstanceState: Bundle) {
+onCreate {
   // ...
   new SLinearLayout {
     button = new SButton() text "Click"
