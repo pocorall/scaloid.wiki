@@ -234,7 +234,8 @@ vibrator.vibrate(500)
 Under the hood, Scaloid defines a function `vibrator` like this:
 
 ```scala
-def vibrator(implicit ctx: Context) = ctx.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
+def vibrator(implicit ctx: Context) = 
+  ctx.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
 ```
 
 All the system service accessors available in Android API level 8 are defined (e.g. `audioManager`, `alarmManager`, `notificationManager`, etc.). The name of a system service accessor is the same as its class name, except that the first character is lowercased.
@@ -559,9 +560,9 @@ STextView("Hello") textSize 15
 Unlike most setters in the Android API, our setters return the object itself. This feature can be used as a syntactic sugar when setters need to be chained or a function returning some object. For example, a snippet of [Java code](http://grepcode.com/file/repository.grepcode.com/java/ext/com.google.android/android-apps/4.1.1_r1/com/example/android/apis/view/ExpandableList1.java?av=h) from ApiDemos that is shown below:
 
 ```java
-public View getGroupView(int groupPosition, boolean isExpanded, View convertView, ViewGroup parent) {
+public View getGroupView(int pos, boolean expanded, View v, ViewGroup parent) {
   TextView textView = getGenericView();
-  textView.setText(getGroup(groupPosition).toString());
+  textView.setText(getGroup(pos).toString());
   return textView;
 }
 ```
@@ -569,8 +570,8 @@ public View getGroupView(int groupPosition, boolean isExpanded, View convertView
 is reduced to:
 
 ```scala
-def getGroupView(groupPosition: Int, isExpanded: Boolean, convertView: View, parent: ViewGroup): View =
-  getGenericView.text = getGroup(groupPosition).toString
+def getGroupView(pos: Int, expanded: Boolean, v: View, parent: ViewGroup): View =
+  getGenericView.text = getGroup(pos).toString
 ```
 
 <sub>**Design considerations on returning values:** In C or Java, the assignment operator `=` returns a right hand side object. However, chaining assignment operator is very rarely used in these languages. Assigning the same value to multiple variables might means that your code is badly designed (except some context such as involving intensive mathematical computations). However, in Scala DSLs, setters return a left hand side object, and chaining setters are more frequent. For example:</sub>

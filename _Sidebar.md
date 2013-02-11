@@ -5,9 +5,9 @@
 - [Demo](https://github.com/pocorall/scaloid-apidemos)
 - [Layout converter](http://layout.scaloid.org)
 
-## [[UI Layout|Layout]]
+## [[UI Layout without XML]]
 
-## [[Implicit conversions|Conversion]]
+## [[Basics]]
 
 ## [[Installation]]
 - [[Quick start|Installation#wiki-start]]
