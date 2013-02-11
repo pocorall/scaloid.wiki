@@ -25,9 +25,11 @@ Android SDK leverages XML to build UI layouts. However, XML is considered still 
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
         <Button android:text="Help" android:id="@+id/help"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                android:layout_width="match_parent" 
+				android:layout_height="wrap_content"/>
         <Button android:text="Sign up" android:id="@+id/signup"
-                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                android:layout_width="match_parent" 
+				android:layout_height="wrap_content"/>
     </LinearLayout>
 </LinearLayout>
 ```
@@ -128,7 +130,8 @@ override def onCreate(savedInstanceState: Bundle) {
   }
   // ...
 }
-// ... uses the button somewhere in other methods (e.g. changing text or adding listeners)
+// ... uses the button somewhere in other methods 
+// (e.g. changing text or adding listeners)
 ```
 
 [Prefixed classes](#prefixed-classes) in Scaloid (e.g. `SButton`) have a companion object that implements `apply` methods that create a new component. These methods also append the component to the layout context that enclose the component. 
