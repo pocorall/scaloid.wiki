@@ -14,9 +14,9 @@
 ## [[Installation]]
 - [[Quick start|Installation#quick-start]]
 - [[Import scaloid to your project|Installation#import-scaloid-to-your-project]]
-- [[Build the source|Installation#build-the-source]]
 
 ## [[Inside Scaloid]]
+- [[Building Scaloid|Inside-Scaloid#building-scaloid]]
 
 ## [[Appendix]]
 - [[Roadmap|Appendix#roadmap]]
