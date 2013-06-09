@@ -1,5 +1,5 @@
 - [[Quick start|Installation#quick-start]]
-- [[Import scaloid to your project|Installation#import-it-to-your-project]]
+- [[Import scaloid to your project|Installation#import-scaloid-to-your-project]]
 - [[Build the source|Installation#build-the-source]]
 
 ## Quick start

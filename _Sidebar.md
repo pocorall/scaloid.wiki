@@ -12,9 +12,9 @@
 ## [[Basics]]
 
 ## [[Installation]]
-- [[Quick start|Installation#wiki-start]]
-- [[Import scaloid to your project|Installation#wiki-import]]
-- [[Build the source|Installation#wiki-build]]
+- [[Quick start|Installation#quick-start]]
+- [[Import scaloid to your project|Installation#import-scaloid-to-your-project]]
+- [[Build the source|Installation#build-the-source]]
 
 ## [[Inside Scaloid]]
 
