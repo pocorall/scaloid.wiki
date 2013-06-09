@@ -13,7 +13,7 @@ Fork [Hello world of Scaloid project](https://github.com/pocorall/hello-scaloid-
 
 Fork [Scaloid examples for sbt](https://github.com/placrosse/scaloid-examples)
 
-### Add Scaloid into your existing project
+### Adopting Scaloid for your existing project
 
 Before start using Scaloid, *check your project is properly configured with Scala language*.
 
