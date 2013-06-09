@@ -1,7 +1,7 @@
-- [[Roadmap|Appendix#wiki-roadmap]]
-- [[Why Scala rather than Xtend?|Appendix#wiki-xtend]]
-- [[Why Scala rather than JRuby?|Appendix#wiki-jruby]]
-- [[FAQs about Scala on Android|Appendix#wiki-faq]]
+- [[Roadmap|Appendix#roadmap]]
+- [[Why Scala rather than Xtend?|Appendix#why-scala-rather-than-xtend]]
+- [[Why Scala rather than JRuby?|Appendix#why-scala-rather-than-jruby]]
+- [[FAQs about Scala on Android|Appendix#faqs-about-scala-on-android]]
 
 ## Roadmap
 
@@ -53,7 +53,7 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
-### FAQs about Scala on Android
+## FAQs about Scala on Android
 
 Because programming in Scala on Android is not a widely known practice yet, many people asks me basic questions about it. Here are some frequently asked questions:
 
