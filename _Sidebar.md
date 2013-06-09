@@ -1,6 +1,8 @@
 # Table of Contents
 - [Home](https://github.com/pocorall/scaloid)
+- [Api doc](http://docs.scaloid.org)
 - [Blog](http://blog.scaloid.org)
+- [Twitter](https://twitter.com/scaloid)
 - [Forum](https://groups.google.com/forum/?fromgroups#!forum/scaloid-user)
 - [Demo](https://github.com/pocorall/scaloid-apidemos)
 - [Layout converter](http://layout.scaloid.org)
@@ -15,11 +17,12 @@
 - [[Build the source|Installation#wiki-build]]
 
 ## [[Appendix]]
-- [[Roadmap|Appendix#wiki-roadmap]]
-- [[Why Scala rather than Xtend?|Appendix#wiki-xtend]]
-- [[Why Scala rather than JRuby?|Appendix#wiki-jruby]]
-- [[FAQs about Scala on Android|Appendix#wiki-faq]]
+- [[Roadmap|Appendix#roadmap]]
+- [[Why Scala rather than Xtend?|Appendix#why-scala-rather-than-xtend]]
+- [[Why Scala rather than JRuby?|Appendix#why-scala-rather-than-jruby]]
+- [[FAQs about Scala on Android|Appendix#faqs-about-scala-on-android]]
+
+## [[Inside Scaloid]]
 
 ## Comparisions
 -   [Comparision with Roboguice](http://blog.scaloid.org/2013/02/scala-is-better-than-injection-framework.html)
--   Comparision with AQuery
