@@ -20,13 +20,15 @@
 * **Build an example of laying out multiple UI**
 * **Write a converter that turns an XML layout into a Scaloid code** <br/>
   [A simple web application](http://layout.scaloid.org) is demonstrated. Providing this functionality as an Eclipse or Intellij plugin would also be great.
-* **WISIWIG layout builder**
+* **WYSIWYG layout builder**
 * **Cover full listener shortcuts**
 * **Cover OpenGL ES and renderscript**
 * **Automatically unregister SensorEventListener onStop()**
 * **Support Google services** <br/>
   Including Google Cloud Messaging (GCM)
-* **iOS?**
+* **Google glass?**
+* **iOS??**
+
 
 ## Why Scala rather than Xtend?
 
