@@ -57,5 +57,5 @@ Version number of Scaloid is consisted of three parts, separated by `_` characte
 
 Please note that Android API provides backward compatibility. Therefore you can use a Scaloid artifact targeted to API level 8 for the Android application using the level 8 or *above*. In other side, Scala does not provide binary compatibility. The Scaloid artifact uploaded to the central repo is compiled with Scala 2.10. If you use other Scala versions, build the artifact as shown in the following subsection.
 
-
-See also: [[Building Scaloid|Inside-Scaloid#building-scaloid]]
+<hr/>
+* See also: [[Building Scaloid|Inside-Scaloid#building-scaloid]]
