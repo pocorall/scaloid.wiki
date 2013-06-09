@@ -18,7 +18,7 @@ Fork [Scaloid examples for sbt](https://github.com/placrosse/scaloid-examples)
 
 Before start using Scaloid, *check your project is properly configured with Scala language*.
 
- 1. [Import Scaloid to your project](#import-it-to-your-project)
+ 1. [Import Scaloid to your project](#import-scaloid-to-your-project)
  1. Declare `import org.scaloid.common._` in your code.
  1. Modify the signature of your classes
   * If your class inherits `Activity`, change it to `SActivity`
