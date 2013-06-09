@@ -1,10 +1,10 @@
-- [[Quick start|Installation#wiki-start]]
-- [[Import scaloid to your project|Installation#wiki-import]]
-- [[Build the source|Installation#wiki-build]]
+- [[Quick start|Installation#quick-start]]
+- [[Import scaloid to your project|Installation#import-it-to-your-project]]
+- [[Build the source|Installation#build-the-source]]
 
 ## Quick start
 
- 1. [Import Scaloid to your project](#wiki-import)
+ 1. [Import Scaloid to your project](#import-it-to-your-project)
  1. Declare `import org.scaloid.common._` in your code.
  1. Modify the signature of your classes
   * If your class inherits `Activity`, change it to `SActivity`
@@ -49,4 +49,3 @@ Please note that Android API provides backward compatibility. Therefore you can 
 1. Issue `mvn package`
 
  * Scaloid can be built with Android API level 8 or higher and Scala version 2.9.1 or higher.
-
