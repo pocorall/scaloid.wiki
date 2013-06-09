@@ -1,4 +1,4 @@
-Scaloid is a library that simplifies your Android code. It makes your code easy to understand and maintain by [[leveraging Scala language|Appendix#wiki-faq]].
+Scaloid is a library that simplifies your Android code. It makes your code easy to understand and maintain by [[leveraging Scala language|Appendix#faqs-about-scala-on-android]].
 
 For example, the code block shown below:
 
