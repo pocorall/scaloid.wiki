@@ -5,19 +5,19 @@ Scaloid employs several implicit conversions. Some of the available implicit con
 
 ```scala
 String => Uri
-```    
+```
 
 The functions such as [play ringtones](#play-ringtones) `play()` or [open URIs](#open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
 
 ```scala
 play("content://media/internal/audio/media/50")
-```    
+```
 
 , open a URI:
 
 ```scala
 openUri("http://scaloid.org")
-```    
+```
 
 , or wherever you want.
 
@@ -58,13 +58,13 @@ def alert(title:CharSequence, textId:Int)(implicit context:Context) = {
 }
 
 def alert(title:CharSequence, text:CharSequence) = ...
-```    
+```
 
 This is not a smart way. Write just one method that defines the logic:
 
 ```scala
 def alert(title:CharSequence, text:CharSequence) = ...
-```    
+```
 
 Then Scaloid implicit conversions will take care about these resource type conversions.
 
@@ -76,7 +76,7 @@ Units `dip` and `sp` can be converted into the pixel unit.
 ```scala
 val inPixel:Int = (32 dip)
 val inPixel2:Int = (22 sp)
-```  
+```
 
 
 ##### Runnable
