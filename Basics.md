@@ -1,4 +1,3 @@
-
 ## Implicit conversions
 Scaloid employs several implicit conversions. Some of the available implicit conversions are shown below:
 
@@ -6,19 +5,19 @@ Scaloid employs several implicit conversions. Some of the available implicit con
 
 ```scala
 String => Uri
-```
+```    
 
 The functions such as [play ringtones](#play-ringtones) `play()` or [open URIs](#open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
 
 ```scala
 play("content://media/internal/audio/media/50")
-```
+```    
 
 , open a URI:
 
 ```scala
 openUri("http://scaloid.org")
-```
+```    
 
 , or wherever you want.
 
@@ -33,7 +32,7 @@ def toast(msg:CharSequence) = ...
 toast(R.string.my_message) // implicit conversion works!
 ```
 
-Although Scaloid provides these conversions implicitly, explicit conversion may be requred in some context. In this case, methods `r2...` are provided for the `Int` type:
+Although Scaloid provides these conversions implicitly, explicit conversion may be required in some context. In this case, methods `r2...` are provided for the `Int` type:
 
 ```scala
 warn("Will display the content of the resource: " + R.string.my_message.r2String)
@@ -54,18 +53,18 @@ def alert(titleId:Int, text:CharSequence)(implicit context:Context) = {
   alert(context.getText(titleId), text)
 }
 
-def alert(titleId:CharSequence, textId:Int)(implicit context:Context) = {
+def alert(title:CharSequence, textId:Int)(implicit context:Context) = {
   alert(title, context.getText(textId))
 }
 
 def alert(title:CharSequence, text:CharSequence) = ...
-```
+```    
 
 This is not a smart way. Write just one method that defines the logic:
 
 ```scala
 def alert(title:CharSequence, text:CharSequence) = ...
-```
+```    
 
 Then Scaloid implicit conversions will take care about these resource type conversions.
 
@@ -77,16 +76,16 @@ Units `dip` and `sp` can be converted into the pixel unit.
 ```scala
 val inPixel:Int = (32 dip)
 val inPixel2:Int = (22 sp)
-```
+```  
 
 
 ##### Runnable
 
 ```scala
-( => Any) => Runnable
-```
+(_ => Any) => Runnable
+```  
 
-`Runnable` also covered with [rich](#rich-classes) and [prefixed classes](#prefixed-classes).
+`Runnable` also covered with [rich](#enriched-implicit-classes) and [prefixed classes](#prefixed-classes).
 
 There are more implicit conversions available. Check the source code as needed.
 
@@ -103,7 +102,7 @@ Many methods in the Android API require an instance of a class `Context`. Provid
 
 ```scala
 implicit val ctx = ...
-```
+```    
 
 or just extend trait `SContext`, which defines it for you. Then the code that required `Context` becomes much simpler, for example:
 
@@ -112,7 +111,7 @@ or just extend trait `SContext`, which defines it for you. Then the code that re
 
 ```scala
 new Intent(context, classOf[MyActivity])
-```
+```    
 
 is reduced to:
 
@@ -223,19 +222,18 @@ Getting system service objects become much simpler. The following legacy code:
 ```scala
 val vibrator = context.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
 vibrator.vibrate(500)
-```
+```    
 
 is reduced to:
 
 ```scala
 vibrator.vibrate(500)
-```
+```    
 
 Under the hood, Scaloid defines a function `vibrator` like this:
 
 ```scala
-def vibrator(implicit ctx: Context) = 
-  ctx.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
+def vibrator(implicit ctx: Context) = ctx.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
 ```
 
 All the system service accessors available in Android API level 8 are defined (e.g. `audioManager`, `alarmManager`, `notificationManager`, etc.). The name of a system service accessor is the same as its class name, except that the first character is lowercased.
