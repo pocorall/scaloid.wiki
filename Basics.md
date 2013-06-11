@@ -83,7 +83,7 @@ val inPixel2:Int = (22 sp)
 
 ```scala
 (_ => Any) => Runnable
-```  
+```
 
 `Runnable` also covered with [rich](#enriched-implicit-classes) and [prefixed classes](#prefixed-classes).
 
@@ -102,7 +102,7 @@ Many methods in the Android API require an instance of a class `Context`. Provid
 
 ```scala
 implicit val ctx = ...
-```    
+```
 
 or just extend trait `SContext`, which defines it for you. Then the code that required `Context` becomes much simpler, for example:
 
@@ -111,7 +111,7 @@ or just extend trait `SContext`, which defines it for you. Then the code that re
 
 ```scala
 new Intent(context, classOf[MyActivity])
-```    
+```
 
 is reduced to:
 
@@ -222,13 +222,13 @@ Getting system service objects become much simpler. The following legacy code:
 ```scala
 val vibrator = context.getSystemService(Context.VIBRATOR_SERVICE).asInstanceOf[Vibrator]
 vibrator.vibrate(500)
-```    
+```
 
 is reduced to:
 
 ```scala
 vibrator.vibrate(500)
-```    
+```
 
 Under the hood, Scaloid defines a function `vibrator` like this:
 
