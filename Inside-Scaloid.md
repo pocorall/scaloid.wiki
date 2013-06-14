@@ -9,7 +9,7 @@ For example, Scaloid contains the following wrapper code for a property `display
   @inline def displayedChild_=(p: Int) = { basis.setDisplayedChild    (p); basis }
 ```
 
-It is simply impossible that manually writing and maintaining helpers for every properties in the Android library,
+It is simply impossible that manually writing and maintaining these helpers for every properties in the Android library,
 so this is automatically generated as a sbt task.
 Use `sbt scaloid:generate` to generate the source code.
 Then all of the files in `src/main/st` folder are processed with the template engine and saved(overwritten) into the `src/main/scala` folder.
