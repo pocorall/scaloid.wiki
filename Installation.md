@@ -40,15 +40,15 @@ For maven:
 ```xml
 <dependency>
     <groupId>org.scaloid</groupId>
-    <artifactId>scaloid</artifactId>
-    <version>1.1_8_2.10</version>
+    <artifactId>scaloid_2.10</artifactId>
+    <version>2.0-8</version>
 </dependency>
 ```
 
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" % "scaloid" % "1.1_8_2.10"
+libraryDependencies += "org.scaloid" %% "scaloid" % "2.0-8"
 ```
 
 ##### Version number
