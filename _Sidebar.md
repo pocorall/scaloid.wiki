@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 - [Home](https://github.com/pocorall/scaloid)
 - [APIdoc](http://docs.scaloid.org)
 - [Blog](http://blog.scaloid.org)
@@ -7,22 +7,22 @@
 - [Demo](https://github.com/pocorall/scaloid#demos)
 - [Layout converter](http://layout.scaloid.org)
 
-## [[Installation]]
+### [[Installation]]
 - [[Quick start|Installation#quick-start]]
 - [[Import scaloid to your project|Installation#import-scaloid-to-your-project]]
 
-## [[UI Layout without XML]]
+### [[UI Layout without XML]]
 
-## [[Basics]]
+### [[Basics]]
 
-## [[Inside Scaloid]]
+### [[Inside Scaloid]]
 - [[Building Scaloid|Inside-Scaloid#building-scaloid]]
 
-## [[Appendix]]
+### [[Appendix]]
 - [[Roadmap|Appendix#roadmap]]
 - [[Why Scala rather than Xtend?|Appendix#why-scala-rather-than-xtend]]
 - [[Why Scala rather than JRuby?|Appendix#why-scala-rather-than-jruby]]
 - [[FAQs about Scala on Android|Appendix#faqs-about-scala-on-android]]
 
-## Comparisions
+### Comparisions
 -   [Comparision with Roboguice](http://blog.scaloid.org/2013/02/scala-is-better-than-injection-framework.html)
