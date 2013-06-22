@@ -7,13 +7,13 @@
 - [Demo](https://github.com/pocorall/scaloid#demos)
 - [Layout converter](http://layout.scaloid.org)
 
-## [[UI Layout without XML]]
-
-## [[Basics]]
-
 ## [[Installation]]
 - [[Quick start|Installation#quick-start]]
 - [[Import scaloid to your project|Installation#import-scaloid-to-your-project]]
+
+## [[UI Layout without XML]]
+
+## [[Basics]]
 
 ## [[Inside Scaloid]]
 - [[Building Scaloid|Inside-Scaloid#building-scaloid]]
