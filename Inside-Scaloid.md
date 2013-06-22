@@ -10,7 +10,7 @@ For example, Scaloid contains the following wrapper code for a property `display
 ```
 
 It is simply impossible that manually writing and maintaining these helpers for every properties in the Android library,
-so this is automatically generated as a sbt task.
+so we generate them automatically with a sbt task.
 Use `sbt scaloid:generate` to generate the source code.
 Then all of the files in `src/main/st` folder are processed with the template engine and saved(overwritten) into the `src/main/scala` folder.
 We used [StringTemplate](http://www.stringtemplate.org) to generate the source code.
