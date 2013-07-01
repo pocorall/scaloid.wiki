@@ -24,5 +24,5 @@
 - [[Why Scala rather than JRuby?|Appendix#why-scala-rather-than-jruby]]
 - [[FAQs about Scala on Android|Appendix#faqs-about-scala-on-android]]
 
-### Comparisions
--   [Comparision with Roboguice](http://blog.scaloid.org/2013/02/scala-is-better-than-injection-framework.html)
+### Comparisons
+-   [Comparison with Roboguice](http://blog.scaloid.org/2013/02/scala-is-better-than-injection-framework.html)
