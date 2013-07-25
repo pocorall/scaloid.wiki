@@ -46,7 +46,7 @@ However, We think that Scala is a better alternative for Android platform, becau
   Scaloid [layout parameter](UI-Layout-without-XML#layout-context) is simple, intuitive, and type-safe.
 
 * **Traits** <br/>
-  Many useful features such as [automatic unregistering receivers](#trait-unregisterreceiverservice) are implemented as traits which permits multiple inheritance.
+  Many useful features such as [automatic unregistering receivers](Basics#trait-unregisterreceiver) are implemented as traits which permits multiple inheritance.
 
 ## Why Scala rather than JRuby?
 
