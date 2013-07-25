@@ -7,7 +7,7 @@ Scaloid employs several implicit conversions. Some of the available implicit con
 String => Uri
 ```
 
-The functions such as [play ringtones](#play-ringtones) `play()` or [open URIs](#open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
+The functions such as [play ringtones](Basics#play-ringtones) `play()` or [open URIs](Basics##open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
 
 ```scala
 play("content://media/internal/audio/media/50")
@@ -85,7 +85,7 @@ val inPixel2:Int = (22 sp)
 (_ => Any) => Runnable
 ```
 
-`Runnable` also covered with [rich](#enriched-implicit-classes) and [prefixed classes](#prefixed-classes).
+`Runnable` also covered with [rich](Basics#enriched-implicit-classes) and [prefixed classes](Basics#prefixed-classes).
 
 There are more implicit conversions available. Check the source code as needed.
 
@@ -164,7 +164,7 @@ is reduced to:
 spinnerDialog("Dialog", "working...")
 ```
 
-When you call `toast`, `longToast` or `spinnerDialog` from non-UI thread, you [don't have to mind about threading](#asynchronous-task-processing).
+When you call `toast`, `longToast` or `spinnerDialog` from non-UI thread, you [don't have to mind about threading](Basics#asynchronous-task-processing).
 The toast example shown above is equivalent to the following Java code: 
 
 ```java
@@ -431,10 +431,10 @@ use a shorthand:
 find[Button](R.id.login)
 ```
 
-Although we provide this shorthand, Scaloid recommends [programmatically laying out UI, not with XML](#ui-layout-without-xml).
+Although we provide this shorthand, Scaloid recommends [programmatically laying out UI, not with XML](UI-Layout-without-XML).
 
 ## Activity as an implicit parameter
-Similar to the [implict context](#context-as-an-implicit-parameter), an `Activity` typed implicit parameter is also required for some methods. Therefore, you have to define an activity as an implicit value:
+Similar to the [implict context](Basics#context-as-an-implicit-parameter), an `Activity` typed implicit parameter is also required for some methods. Therefore, you have to define an activity as an implicit value:
 
 ```scala
 implicit val ctx: Activity = ...
@@ -605,7 +605,7 @@ def getInstance = new STextView {
 
 These classes explicitly provide the extra methods that was provided implicitly.
 
-Aditionally, prefixed classes support [implicit context value](#context-as-an-implicit-parameter) and additional syntactic sugar. For example, many classes have `.apply(...)` methods for creating a new instance:
+Aditionally, prefixed classes support [implicit context value](Basics#context-as-an-implicit-parameter) and additional syntactic sugar. For example, many classes have `.apply(...)` methods for creating a new instance:
 
 ```scala
 STextView("Hello")
@@ -687,7 +687,7 @@ new AlertDialog.Builder(context)
   }).show()
 ```
 
-When you call `show()` or `alert` from non-UI thread, you [don't have to mind about threading](#asynchronous-task-processing).
+When you call `show()` or `alert` from non-UI thread, you [don't have to mind about threading](Basics#asynchronous-task-processing).
 
 ### Class SArrayAdapter
 
