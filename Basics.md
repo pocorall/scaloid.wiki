@@ -7,7 +7,7 @@ Scaloid employs several implicit conversions. Some of the available implicit con
 String => Uri
 ```
 
-The functions such as [play ringtones](Basics#play-ringtones) `play()` or [open URIs](Basics##open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
+The functions such as [play ringtones](Basics#play-ringtones) `play()` or [open URIs](Basics#open-uris) `openUri()` takes an instance of `Uri` as a parameter. However, we frequently have URIs as a `String`. Scaloid implicitly converts `String` into `Uri`. Therefore, you can freely use `String` when you play a ringtone:
 
 ```scala
 play("content://media/internal/audio/media/50")
