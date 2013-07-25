@@ -37,13 +37,13 @@ Xtend natively supports 1) converting Java bean style getter/setters into the as
 However, We think that Scala is a better alternative for Android platform, because Scala is mature than Xtend and has these advanced features:
 
 * **Implicit conversion** <br/>
-  Check [implicit conversions](#implicit-conversions) section to see how Scaloid leverage it.
+  Check [implicit conversions](Basics#implicit-conversions) section to see how Scaloid leverage it.
 
 * **Implicit parameter** <br/>
-  Hiding some common values (e.g. [context object](#context-as-an-implicit-parameter), [tag for logging](#logging), and [layout context](#layout-context)) from the parameter list is possible by the Scala's implicit parameters.
+  Hiding some common values (e.g. [context object](Basics#context-as-an-implicit-parameter), [tag for logging](Basics#logging), and [layout context](UI-Layout-without-XML#layout-context)) from the parameter list is possible by the Scala's implicit parameters.
 
 * **Advanced type system** <br/>
-  Scaloid [layout parameter](#layout-context) is simple, intuitive, and type-safe.
+  Scaloid [layout parameter](UI-Layout-without-XML#layout-context) is simple, intuitive, and type-safe.
 
 * **Traits** <br/>
   Many useful features such as [automatic unregistering receivers](#trait-unregisterreceiverservice) are implemented as traits which permits multiple inheritance.
