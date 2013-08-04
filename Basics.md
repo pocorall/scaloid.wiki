@@ -622,14 +622,31 @@ SIntent[MyActivity]
 If the setter ends with `...Enabled`, Scaloid adds functions named `enable...` and `disable...`. For example:
 
 ```scala
-new SLinearLayout().disableVerticalScrollBar
+layout1.setVerticalScrollBarEnabled(true)
+layout2.setVerticalScrollBarEnabled(false)
 ```
 
 is equivalent to:
 
 ```scala
-new SLinearLayout().verticalScrollBarEnabled(false)
+layout1.enableVerticalScrollBar
+layout1.disableVerticalScrollBar
 ```
+
+And,
+
+```scala
+button1.setEnabled(false)
+button2.setEnabled(true)
+```
+
+is equivalent to:
+
+```scala
+button1.enable
+button2.disable
+```
+
 
 Because setting the property `orientation = VERTICAL` for `SLinearLayout` is frequently used, we provide a shorthand:
 
