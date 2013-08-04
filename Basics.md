@@ -630,7 +630,7 @@ is equivalent to:
 
 ```scala
 layout1.enableVerticalScrollBar
-layout1.disableVerticalScrollBar
+layout2.disableVerticalScrollBar
 ```
 
 And,
