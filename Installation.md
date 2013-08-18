@@ -11,7 +11,7 @@ Fork [Hello world of Scaloid project](https://github.com/pocorall/hello-scaloid-
 
 **For sbt:**
 
-Fork [Scaloid examples for sbt](https://github.com/placrosse/scaloid-examples)
+Fork [Hello world of Scaloid for sbt](https://github.com/pocorall/hello-scaloid-sbt)
 
 ### Adopting Scaloid for your existing project
 
