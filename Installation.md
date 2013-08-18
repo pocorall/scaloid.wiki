@@ -28,7 +28,12 @@ Before start using Scaloid, *check your project is properly configured with Scal
 
 Then, you are ready to use Scaloid.
 
-If you want to see how Scaloid can be used in action, check a [Scala port of apidemos app](https://github.com/pocorall/scaloid-apidemos).
+### List of open-source projects that uses Scaloid
+
+See how Scaloid can be used in action:
+
+ * [Scala port of apidemos app](https://github.com/pocorall/scaloid-apidemos)
+ * [SSH Beam](https://github.com/fxthomas/sshbeam)
 
 
 ## Import Scaloid to your project
@@ -41,14 +46,14 @@ For maven:
 <dependency>
     <groupId>org.scaloid</groupId>
     <artifactId>scaloid_2.10</artifactId>
-    <version>2.2-8</version>
+    <version>2.3-8</version>
 </dependency>
 ```
 
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "2.2-8"
+libraryDependencies += "org.scaloid" %% "scaloid" % "2.3-8"
 ```
 
 ##### Version number
