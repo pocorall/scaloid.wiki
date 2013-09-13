@@ -53,7 +53,7 @@ For maven:
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "2.3-8"
+libraryDependencies += "org.scaloid" %% "scaloid" % "2.4-8"
 ```
 
 ##### Version number
