@@ -18,7 +18,7 @@ Scaloid is a library that simplifies your Android code. It makes your code easy 
    Fork this for sbt build.
  * [<b>Scaloid port of apidemos app</b>](https://github.com/pocorall/scaloid-apidemos)<br/>
    Learn how Scaloid can be used in action.
- * [<b>List of projects using Scaloid</b>](https://github.com/pocorall/scaloid/wiki#list-of-projects-using-scaloid)
+ * [[<b>List of projects using Scaloid</b>|Appendix#list-of-projects-using-scaloid]]
  * [<b>Tutorial by Gaston Hillar</b>](http://www.drdobbs.com/mobile/developing-android-apps-with-scala-and-s/240161584)
 
 ## Let's make it together!
@@ -28,5 +28,3 @@ If you have any idea to improve Scaloid, feel free to open issues or post patche
 If you want look into inside of Scaloid, this document would be helpful:
 
  * [[Inside Scaloid|Inside-Scaloid]]
-
- * [[List of projects using Scaloid|Appendix#list-of-projects-using-scaloid]]
