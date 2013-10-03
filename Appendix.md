@@ -1,7 +1,16 @@
+- [[List of projects using Scaloid|Appendix#list-of-projects-using-scaloid]]
 - [[Roadmap|Appendix#roadmap]]
 - [[Why Scala rather than Xtend?|Appendix#why-scala-rather-than-xtend]]
 - [[Why Scala rather than JRuby?|Appendix#why-scala-rather-than-jruby]]
 - [[FAQs about Scala on Android|Appendix#faqs-about-scala-on-android]]
+
+## List of projects using Scaloid
+
+* [Soundcorset metronome & tuner](http://blog.scaloid.org/2013/01/scaloid-powered-soundcorset-metronome.html)
+* [SSH Beam](https://github.com/fxthomas/sshbeam)
+* [Titan](https://github.com/DonnieWest/Titan)
+
+**Share your experience of using Scaloid** by blogging about it and let me know the URL of the post and the name of your Android application via pocorall@gmail.com. Then I will add a link to your post here.
 
 ## Roadmap
 
