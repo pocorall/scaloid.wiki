@@ -27,12 +27,6 @@ This software is licensed under the [Apache 2 license](http://www.apache.org/lic
 If you have any idea to improve Scaloid, feel free to open issues or post patches.
 If you want look into inside of Scaloid, this document would be helpful:
 
- * [Inside Scaloid](https://github.com/pocorall/scaloid/wiki/Inside-Scaloid)
+ * [[Inside Scaloid|Inside-Scaloid]]
 
-### List of projects using Scaloid
-
-* [Soundcorset metronome & tuner](http://blog.scaloid.org/2013/01/scaloid-powered-soundcorset-metronome.html)
-* [SSH Beam](https://github.com/fxthomas/sshbeam)
-* [Titan](https://github.com/DonnieWest/Titan)
-
-**Share your experience of using Scaloid** by blogging about it and let me know the URL of the post and the name of your Android application via pocorall@gmail.com. Then I will add a link to your post here.
+ * [[List of projects using Scaloid|Appendix#list-of-projects-using-scaloid]]
