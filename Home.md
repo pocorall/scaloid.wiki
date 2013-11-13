@@ -29,4 +29,3 @@ If you want look into inside of Scaloid, this document would be helpful:
 
  * [[Inside Scaloid|Inside-Scaloid]]
  
-### [List of projects using Scaloid](https://github.com/pocorall/scaloid/wiki/Appendix#list-of-projects-using-scaloid)
