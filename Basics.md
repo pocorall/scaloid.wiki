@@ -21,6 +21,15 @@ openUri("http://scaloid.org")
 
 , or wherever you want.
 
+##### Unit conversion
+
+Units `dip` and `sp` can be converted into the pixel unit.
+
+```scala
+val inPixel:Int = (32 dip)
+val inPixel2:Int = (22 sp)
+```
+
 ##### Resource IDs
 
 Scaloid provides several implicit conversions that convert from `Int` type resource ID to `CharSequence`, `Array[CharSequence]`, `Array[String]`, `Drawable` and `Movie`.
@@ -39,6 +48,7 @@ warn("Will display the content of the resource: " + R.string.my_message.r2String
 ```
 
 Currently, `r2Text`, `r2TextArray`, `r2String`, `r2StringArray`, `r2Drawable` and `r2Movie` is provided.
+
 
 ##### Why implicit conversion of Resource ID is cool?
 
@@ -67,16 +77,6 @@ def alert(title:CharSequence, text:CharSequence) = ...
 ```
 
 Then Scaloid implicit conversions will take care about these resource type conversions.
-
-
-##### Unit conversion
-
-Units `dip` and `sp` can be converted into the pixel unit.
-
-```scala
-val inPixel:Int = (32 dip)
-val inPixel2:Int = (22 sp)
-```
 
 
 ##### Runnable
