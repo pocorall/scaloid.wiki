@@ -28,8 +28,6 @@ Before start using Scaloid, *check your project is properly configured with Scal
 
 Then, you are ready to use Scaloid.
 
- * [List of projects using Scaloid](https://github.com/pocorall/scaloid/wiki#list-of-projects-using-scaloid)
-
 ## Import Scaloid to your project
 
 Scaloid is released to the central maven repository.
