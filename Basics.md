@@ -40,7 +40,7 @@ warn("Will display the content of the resource: " + R.string.my_message.r2String
 
 Currently, `r2Text`, `r2TextArray`, `r2String`, `r2StringArray`, `r2Drawable` and `r2Movie` is provided.
 
-**Why implicit conversion of Resource ID is cool?**
+##### Why implicit conversion of Resource ID is cool?
 
 Android API provides two versions of methods for string resources; One for `CharSequence`, the other for `Int` as a resource ID. If you write a function that handles Android resource, you also have to expose methods for every combination of two versions of resources:
 
