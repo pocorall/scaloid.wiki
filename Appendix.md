@@ -10,6 +10,7 @@
 * [SSH Beam](https://github.com/fxthomas/sshbeam)
 * [Titan](https://github.com/DonnieWest/Titan)
 * [PonyNote](https://github.com/Moredread/PonyNote)
+* [Mocka](https://github.com/fxthomas/mocka)
 
 **Share your experience of using Scaloid** by blogging about it and let me know the URL of the post and the name of your Android application via pocorall@gmail.com. Then I will add a link to your post here.
 
