@@ -3,6 +3,12 @@
 
 ## Quick start
 
+### Migration guide
+You may hesitate to adopt Scaloid because it might just a toy project and might not provide a functionality `X` in which you have absolute needs.
+However, you always have a fallback makes use of plain-old Android API whenever Scaloid does not fits good for you.
+You can only use Scaloid when you satisfied with it.
+You can migrate only a part of the your code, using only a part of functionality in Scaloid.
+
 ### Starting a new project
 
 **For maven:**
@@ -52,6 +58,7 @@ libraryDependencies += "org.scaloid" %% "scaloid" % "3.0-8"
 Version number of Scaloid is consisted of two parts, separated by a `-` character. The first part is the version of Scaloid, the second is the level of Android API.
 
 Please note that Android API provides backward compatibility. Therefore you can use a Scaloid artifact targeted to API level 8 for the Android application using the level 8 or *above*. In other side, Scala does not provide binary compatibility. The Scaloid artifact uploaded to the central repo is compiled with Scala 2.10. If you use other Scala versions, build the artifact as shown in the following subsection.
+
 
 <hr/>
 * See also: [[Building Scaloid|Inside-Scaloid#building-scaloid]]
