@@ -11,6 +11,10 @@
 * [Titan](https://github.com/DonnieWest/Titan)
 * [PonyNote](https://github.com/Moredread/PonyNote)
 * [Mocka](https://github.com/fxthomas/mocka)
+* [Scaloid player](https://github.com/arussel/scaloid-player)
+* [Parse-scaloid](https://github.com/jhedev/parse-scaloid)
+* [ScaloidChat](https://github.com/TokyoScalaDevelopers/ScaloidChat)
+* [ScaloidCalculator](https://github.com/TokyoScalaDevelopers/ScaloidCalculator)
 
 **Share your experience of using Scaloid** by blogging about it and let me know the URL of the post and the name of your Android application via pocorall@gmail.com. Then I will add a link to your post here.
 
