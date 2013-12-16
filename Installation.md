@@ -3,11 +3,6 @@
 
 ## Quick start
 
-You may hesitate to adopt Scaloid because it might just a toy project and might not provide a functionality `X` in which you have absolute needs.
-Don't worry. You can just use plain-old Android API whenever Scaloid does not fits good for you.
-You can only use Scaloid when you satisfied with it.
-You can migrate only a part of the your code, using only a part of functionality provided by Scaloid.
-
 ### Starting a new project
 
 **For maven:**
