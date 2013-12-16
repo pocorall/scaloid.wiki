@@ -3,7 +3,6 @@
 
 ## Quick start
 
-### Migration guide
 You may hesitate to adopt Scaloid because it might just a toy project and might not provide a functionality `X` in which you have absolute needs.
 Don't worry. You can just use plain-old Android API whenever Scaloid does not fits good for you.
 You can only use Scaloid when you satisfied with it.
