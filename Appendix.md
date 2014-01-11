@@ -85,5 +85,7 @@ According to a [benchmark](http://shootout.alioth.debian.org/), runtime performa
 ##### How much slow the compilation?
 Compiling Scala source code and applying proguard takes some time. However, if you have a machine with a multi-core CPU and SSD, it would be a matter of few seconds.
 
+* Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration)
+
 ##### Is it hard to setup a Scala + Android project?
 It's not hard. There is an [maven project template](https://github.com/pocorall/hello-scaloid-maven) or [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
