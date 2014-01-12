@@ -88,4 +88,4 @@ Compiling Scala source code and applying proguard takes some time. However, if y
 * Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration)
 
 ##### Is it hard to setup a Scala + Android project?
-It's not hard. There is an [maven project template](https://github.com/pocorall/hello-scaloid-maven) or [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
+It's not hard. There is an [maven project template](https://github.com/pocorall/hello-scaloid-maven) and [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
