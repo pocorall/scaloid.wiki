@@ -73,7 +73,7 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
-##### I can't use Scaloid because it does not provide functionality X.
+##### I can't use Scaloid because it does not provide a functionality X.
 You can always use plain-old Android API with Java language within your Scaloid project.
 If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, just write it in old-way.
 
