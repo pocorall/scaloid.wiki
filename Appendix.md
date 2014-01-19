@@ -46,9 +46,9 @@
 * **Google glass?**
 * **iOS??**
 
-## FAQs about Scala on Android
+## FAQs about Scaloid
 
-#### Why Scala rather than Xtend?
+##### Why Scala rather than Xtend?
 
 Xtend natively supports 1) converting Java bean style getter/setters into the assignment style 2) automatically shorten the clutters when calling one-method callback interface by converting it into closure-like style. Because these are language features, Xtend users can enjoy these features without any wrapper library. We hope that Scala also adopt these benefits soon.
 
@@ -66,14 +66,14 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Traits** <br/>
   Many useful features such as [automatic unregistering receivers](Basics#trait-unregisterreceiver) are implemented as traits which permits multiple inheritance.
 
-#### Why Scala rather than JRuby?
+##### Why Scala rather than JRuby?
 
 * **Type-safety**
 
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
-#### I can't use Scaloid because it does not provide functionality X.
+##### I can't use Scaloid because it does not provide functionality X.
 You can always use plain-old Android API with Java language within your Scaloid project.
 If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, just write it in old-way.
 
@@ -81,16 +81,16 @@ If some feature of Scaloid is missing, buggy, or if you don't understand how to 
 
 Because programming in Scala on Android is not a widely known practice yet, many people asks me basic questions about it. Here are some frequently asked questions:
 
-#### How big is the compiled apk?
+##### How big is the compiled apk?
 For Scala + Android projects, using [proguard](http://proguard.sourceforge.net/) is mandatory. After the library is reduced by proguard, overhead caused by the Scala standard library is about several hundred kilobytes, although it depends on how much you used the library in your code.
 
-#### How much slow the application?
+##### How much slow the application?
 According to a [benchmark](http://shootout.alioth.debian.org/), runtime performance of Scala is a little worse than that of Java. However, because most of the code using Scaloid is writing UI and core logic, these performance difference is nearly not noticeable. Still, the display will consume most of the battery life, not Scala.
 
-#### How much slow the compilation?
+##### How much slow the compilation?
 Compiling Scala source code and applying proguard takes some time. However, if you have a machine with a multi-core CPU and SSD, it would be a matter of few seconds.
 
 * Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration)
 
-#### Is it hard to setup a Scala + Android project?
+##### Is it hard to setup a Scala + Android project?
 It's not hard. There is an [maven project template](https://github.com/pocorall/hello-scaloid-maven) and [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
