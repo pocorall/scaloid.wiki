@@ -46,8 +46,9 @@
 * **Google glass?**
 * **iOS??**
 
+## FAQs about Scala on Android
 
-## Why Scala rather than Xtend?
+##### Why Scala rather than Xtend?
 
 Xtend natively supports 1) converting Java bean style getter/setters into the assignment style 2) automatically shorten the clutters when calling one-method callback interface by converting it into closure-like style. Because these are language features, Xtend users can enjoy these features without any wrapper library. We hope that Scala also adopt these benefits soon.
 
@@ -65,12 +66,16 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Traits** <br/>
   Many useful features such as [automatic unregistering receivers](Basics#trait-unregisterreceiver) are implemented as traits which permits multiple inheritance.
 
-## Why Scala rather than JRuby?
+##### Why Scala rather than JRuby?
 
 * **Type-safety**
 
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
+
+##### I can't use Scaloid because it does not provide functionality X.
+You can always use plain-old Android API with Java language within your Scaloid project.
+If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, just write it in old-way.
 
 ## FAQs about Scala on Android
 
