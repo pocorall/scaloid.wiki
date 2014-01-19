@@ -77,7 +77,7 @@ However, We think that Scala is a better alternative for Android platform, becau
 You can always use plain-old Android API with Java language within your Scaloid project.
 If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, just write it in old-way.
 
-#### FAQs about Scala on Android
+## FAQs about Scala on Android
 
 Because programming in Scala on Android is not a widely known practice yet, many people asks me basic questions about it. Here are some frequently asked questions:
 
