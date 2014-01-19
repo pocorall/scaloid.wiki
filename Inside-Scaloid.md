@@ -3,7 +3,7 @@ This section provides basic knowledge for contributors.
 ## Building Scaloid
 
 #### Prerequisities
- * sbt
+ * sbt 0.13.1 or later
  * Android SDK Level 8
 
 ### Task `scaloid:generate`
