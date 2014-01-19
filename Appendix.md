@@ -91,4 +91,4 @@ According to a [benchmark](http://shootout.alioth.debian.org/), runtime performa
 Clean rebuild of compile-proguard-package-deploy takes some time (30~70 secs approx). However, if you set up incremental build, the build time becomes a matter of few seconds. Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration).
 
 ##### Is it hard to setup a Scala + Android project?
-It's not hard. There is an [maven project template](https://github.com/pocorall/hello-scaloid-maven) and [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
+It's not hard. There is a [maven project template](https://github.com/pocorall/hello-scaloid-maven) and a [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
