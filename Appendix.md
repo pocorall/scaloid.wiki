@@ -88,9 +88,7 @@ For Scala + Android projects, using [proguard](http://proguard.sourceforge.net/)
 According to a [benchmark](http://shootout.alioth.debian.org/), runtime performance of Scala is a little worse than that of Java. However, because most of the code using Scaloid is writing UI and core logic, these performance difference is nearly not noticeable. Still, the display will consume most of the battery life, not Scala.
 
 ##### How much slow the compilation?
-Compiling Scala source code and applying proguard takes some time. However, if you have a machine with a multi-core CPU and SSD, it would be a matter of few seconds.
-
-* Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration)
+Clean rebuild of compile-proguard-package-deploy takes some time (30~70 secs approx). However, if you set up incremental build, it would be a matter of few seconds. Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration).
 
 ##### Is it hard to setup a Scala + Android project?
 It's not hard. There is an [maven project template](https://github.com/pocorall/hello-scaloid-maven) and [sbt project template](https://github.com/pocorall/hello-scaloid-sbt).
