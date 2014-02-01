@@ -29,6 +29,19 @@ Units `dip` and `sp` can be converted into the pixel unit.
 val inPixel:Int = (32 dip)
 val inPixel2:Int = (22 sp)
 ```
+Units `dip` and `sp` can be converted into the pixel unit.
+
+```scala
+val inPixel:Int = 32.dip
+val inPixel2:Int = 22.sp
+```
+
+Reversely, pixel unit can also be converted into `dip` and `sp` unit.
+
+```scala
+val inDip:Double = 35.px2dip
+val inSp:Double = 27.px2sp
+```
 
 ##### Resource IDs
 
