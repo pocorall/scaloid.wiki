@@ -48,6 +48,10 @@
 
 ## FAQs about Scaloid
 
+##### I can't use Scaloid because it does not provide a functionality X.
+You can always use plain-old Android API with Java language within your Scaloid project.
+If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, you have always a workaround.
+
 ##### Why Scala rather than Xtend?
 
 Xtend natively supports 1) converting Java bean style getter/setters into the assignment style 2) automatically shorten the clutters when calling one-method callback interface by converting it into closure-like style. Because these are language features, Xtend users can enjoy these features without any wrapper library. We hope that Scala also adopt these benefits soon.
@@ -73,9 +77,6 @@ However, We think that Scala is a better alternative for Android platform, becau
 * **Runtime performance** (and your precious battery)<br/>
   See a [benchmark](http://shootout.alioth.debian.org/)
 
-##### I can't use Scaloid because it does not provide a functionality X.
-You can always use plain-old Android API with Java language within your Scaloid project.
-If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, you have always a workaround.
 
 ## FAQs about Scala on Android
 
