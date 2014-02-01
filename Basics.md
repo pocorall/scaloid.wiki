@@ -26,12 +26,6 @@ openUri("http://scaloid.org")
 Units `dip` and `sp` can be converted into the pixel unit.
 
 ```scala
-val inPixel:Int = (32 dip)
-val inPixel2:Int = (22 sp)
-```
-Units `dip` and `sp` can be converted into the pixel unit.
-
-```scala
 val inPixel:Int = 32.dip
 val inPixel2:Int = 22.sp
 ```
