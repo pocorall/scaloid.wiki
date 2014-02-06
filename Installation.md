@@ -38,14 +38,14 @@ For maven:
 <dependency>
     <groupId>org.scaloid</groupId>
     <artifactId>scaloid_2.10</artifactId>
-    <version>3.0-8</version>
+    <version>3.2.1-8</version>
 </dependency>
 ```
 
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "3.0-8"
+libraryDependencies += "org.scaloid" %% "scaloid" % "3.2.1-8"
 ```
 
 ##### Version number
