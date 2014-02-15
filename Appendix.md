@@ -17,6 +17,7 @@
 * [ScaloidCalculator](https://github.com/TokyoScalaDevelopers/ScaloidCalculator)
 * [Android MusicPlayer](https://github.com/firefoxmmx2/Android_MusicPlayer)
 * [Free tether](https://github.com/thypon/free-tether)
+* [Douban android client](https://github.com/jinntrance/douban-android)
 
 **Share your experience of using Scaloid** by blogging about it and let me know the URL of the post and the name of your Android application via pocorall@gmail.com. Then I will add a link to your post here.
 
