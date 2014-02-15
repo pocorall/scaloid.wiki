@@ -1,7 +1,6 @@
 - [[List of projects using Scaloid|Appendix#list-of-projects-using-scaloid]]
 - [[Roadmap|Appendix#roadmap]]
-- [[Why Scala rather than Xtend?|Appendix#why-scala-rather-than-xtend]]
-- [[Why Scala rather than JRuby?|Appendix#why-scala-rather-than-jruby]]
+- [[FAQs about Scaloid|Appendix##wiki-faqs-about-scaloid]]
 - [[FAQs about Scala on Android|Appendix#faqs-about-scala-on-android]]
 
 ## List of projects using Scaloid
