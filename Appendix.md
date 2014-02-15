@@ -49,7 +49,7 @@
 ## FAQs about Scaloid
 
 ##### I can't use Scaloid because it does not provide a functionality X.
-You can always use plain-old Android API with Java language within your Scaloid project.
+You can always use plain-old Android API within your Scaloid project.
 If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, you have always a workaround.
 
 ##### Why Scala rather than Xtend?
