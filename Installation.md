@@ -48,6 +48,14 @@ For sbt:
 libraryDependencies += "org.scaloid" %% "scaloid" % "3.2.1-8"
 ```
 
+For Android Studio using gradle:
+
+Add this line to your `build.gradle` file:
+
+```
+compile 'org.scaloid:scaloid_2.10:3.2.1-8+'
+```
+
 ##### Version number
 Version number of Scaloid is consisted of two parts, separated by a `-` character. The first part is the version of Scaloid, the second is the level of Android API.
 
