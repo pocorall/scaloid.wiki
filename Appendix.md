@@ -84,10 +84,10 @@ Because programming in Scala on Android is not a widely known practice yet, many
 ##### How big is the compiled apk?
 For Scala + Android projects, using [proguard](http://proguard.sourceforge.net/) is mandatory. After the library is reduced by proguard, overhead caused by the Scala standard library is about several hundred kilobytes, although it depends on how much you used the library in your code.
 
-##### How much slow the application?
+##### How much slower is the application?
 According to a [benchmark](http://shootout.alioth.debian.org/), runtime performance of Scala is a little worse than that of Java. However, because most of the code using Scaloid is writing UI and core logic, these performance difference is nearly not noticeable. Still, the display will consume most of the battery life, not Scala.
 
-##### How much slow the compilation?
+##### How much slower is the compilation?
 Clean rebuild of compile-proguard-package-deploy takes some time (30~70 secs approx). However, if you set up incremental build, the build time becomes a matter of few seconds. Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration).
 
 ##### Is it hard to setup a Scala + Android project?
