@@ -55,13 +55,13 @@ If some feature of Scaloid is missing, buggy, or if you don't understand how to 
 
 Xtend natively supports 1) converting Java bean style getter/setters into the assignment style 2) automatically shorten the clutters when calling one-method callback interface by converting it into closure-like style. Because these are language features, Xtend users can enjoy these features without any wrapper library. We hope that Scala also adopt these benefits soon.
 
-However, We think that Scala is a better alternative for Android platform, because Scala is mature than Xtend and has these advanced features:
+However, We think that Scala is a better alternative for Android platform, because Scala is more mature than Xtend and has these advanced features:
 
 * **Implicit conversion** <br/>
-  Check [implicit conversions](Basics#implicit-conversions) section to see how Scaloid leverage it.
+  Check [implicit conversions](Basics#implicit-conversions) section to see how Scaloid leverages it.
 
 * **Implicit parameter** <br/>
-  Hiding some common values (e.g. [context object](Basics#context-as-an-implicit-parameter), [tag for logging](Basics#logging), and [layout context](UI-Layout-without-XML#layout-context)) from the parameter list is possible by the Scala's implicit parameters.
+  Hiding some common values (e.g. [context object](Basics#context-as-an-implicit-parameter), [tag for logging](Basics#logging), and [layout context](UI-Layout-without-XML#layout-context)) from the parameter list is possible using Scala's implicit parameters.
 
 * **Advanced type system** <br/>
   Scaloid [layout parameter](UI-Layout-without-XML#layout-context) is simple, intuitive, and type-safe.
@@ -85,7 +85,7 @@ Because programming in Scala on Android is not a widely known practice yet, many
 For Scala + Android projects, using [proguard](http://proguard.sourceforge.net/) is mandatory. After the library is reduced by proguard, overhead caused by the Scala standard library is about several hundred kilobytes, although it depends on how much you used the library in your code.
 
 ##### How much slower is the application?
-According to a [benchmark](http://shootout.alioth.debian.org/), runtime performance of Scala is a little worse than that of Java. However, because most of the code using Scaloid is writing UI and core logic, these performance difference is nearly not noticeable. Still, the display will consume most of the battery life, not Scala.
+According to a [benchmark](http://shootout.alioth.debian.org/), runtime performance of Scala is a little worse than that of Java. However, because most of the code using Scaloid is writing UI and core logic, the performance difference is nearly not noticeable. Still, the display will consume most of the battery life, not Scala.
 
 ##### How much slower is the compilation?
 Clean rebuild of compile-proguard-package-deploy takes some time (30~70 secs approx). However, if you set up incremental build, the build time becomes a matter of few seconds. Please refer to [tips for faster development iteration](https://github.com/pocorall/hello-scaloid-sbt#tips-for-faster-development-iteration).
