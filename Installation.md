@@ -37,15 +37,15 @@ For maven:
 ```xml
 <dependency>
     <groupId>org.scaloid</groupId>
-    <artifactId>scaloid_2.10</artifactId>
-    <version>3.2.1-8</version>
+    <artifactId>scaloid_2.11</artifactId>
+    <version>3.3-8</version>
 </dependency>
 ```
 
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "3.2.1-8"
+libraryDependencies += "org.scaloid" %% "scaloid" % "3.3-8"
 ```
 
 For Android Studio using gradle:
@@ -53,7 +53,7 @@ For Android Studio using gradle:
 Add this line to your `build.gradle` file:
 
 ```
-compile 'org.scaloid:scaloid_2.10:3.2.1-8+'
+compile 'org.scaloid:scaloid_2.10:3.3-8+'
 ```
 
 ##### Version number
