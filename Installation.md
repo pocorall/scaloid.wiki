@@ -59,7 +59,7 @@ compile 'org.scaloid:scaloid_2.10:3.3-8+'
 ##### Version number
 Version number of Scaloid is consisted of two parts, separated by a `-` character. The first part is the version of Scaloid, the second is the level of Android API.
 
-Please note that Android API provides backward compatibility. Therefore you can use a Scaloid artifact targeted to API level 8 for the Android application using the level 8 or *above*. In other side, Scala does not provide binary compatibility. The Scaloid artifact uploaded to the central repo is compiled with Scala 2.10. If you use other Scala versions, build the artifact as shown in the following subsection.
+Please note that Android API provides backward compatibility. Therefore you can use a Scaloid artifact targeted to API level 8 for the Android application using the level 8 or *above*. In other side, Scala does not provide binary compatibility. The Scaloid artifact uploaded to the central repo is compiled with Scala 2.10 and 2.11. If you use other Scala versions, build the artifact as shown in the following subsection.
 
 
 <hr/>
