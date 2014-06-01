@@ -5,13 +5,13 @@
 
 ### Starting a new project
 
+**For sbt:**
+
+Fork [Hello world of Scaloid for sbt](https://github.com/pocorall/hello-scaloid-sbt) (recommended).
+
 **For maven:**
 
 Fork [Hello world of Scaloid project](https://github.com/pocorall/hello-scaloid-maven).
-
-**For sbt:**
-
-Fork [Hello world of Scaloid for sbt](https://github.com/pocorall/hello-scaloid-sbt)
 
 ### Adopting Scaloid for your existing project
 
@@ -27,6 +27,11 @@ Before start using Scaloid, *check your project is properly configured with Scal
     `implicit val ctx: Context = ...`
 
 Then, you are ready to use Scaloid.
+
+## Troubleshooting
+
+#### java.lang.IllegalArgumentException: method ID not in [0, 0xffff]: 65536
+Proguard is not properly setup. Please refer a configuration file from [official template project for sbt](https://github.com/pocorall/hello-scaloid-sbt) and [maven](https://github.com/pocorall/hello-scaloid-maven).
 
 ## Import Scaloid to your project
 
