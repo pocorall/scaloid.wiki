@@ -53,7 +53,7 @@ For Android Studio using gradle:
 Add this line to your `build.gradle` file:
 
 ```
-compile 'org.scaloid:scaloid_2.11:3.3-8+'
+compile 'org.scaloid:scaloid_2.11:3.4-10+'
 ```
 
 ##### Version number
