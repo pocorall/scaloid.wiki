@@ -38,14 +38,14 @@ For maven:
 <dependency>
     <groupId>org.scaloid</groupId>
     <artifactId>scaloid_2.11</artifactId>
-    <version>3.3-8</version>
+    <version>3.4-10</version>
 </dependency>
 ```
 
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "3.3-8"
+libraryDependencies += "org.scaloid" %% "scaloid" % "3.4-10"
 ```
 
 For Android Studio using gradle:
@@ -53,13 +53,13 @@ For Android Studio using gradle:
 Add this line to your `build.gradle` file:
 
 ```
-compile 'org.scaloid:scaloid_2.10:3.3-8+'
+compile 'org.scaloid:scaloid_2.11:3.3-8+'
 ```
 
 ##### Version number
 Version number of Scaloid is consisted of two parts, separated by a `-` character. The first part is the version of Scaloid, the second is the level of Android API.
 
-Please note that Android API provides backward compatibility. Therefore you can use a Scaloid artifact targeted to API level 8 for the Android application using the level 8 or *above*. In other side, Scala does not provide binary compatibility. The Scaloid artifact uploaded to the central repo is compiled with Scala 2.10 and 2.11. If you use other Scala versions, build the artifact as shown in the following subsection.
+Please note that Android API provides backward compatibility. Therefore you can use a Scaloid artifact targeted to API level 10 for the Android application using the level 10 or *above*. In other side, Scala does not provide binary compatibility. The Scaloid artifact uploaded to the central repo is compiled with Scala 2.11. If you use other Scala versions, build the artifact as shown in the following subsection.
 
 
 <hr/>
