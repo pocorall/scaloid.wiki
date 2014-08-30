@@ -5,13 +5,11 @@
 
 ### Starting a new project
 
-**For sbt:**
+Fork one of this to start a new project:
 
-Fork [Hello world of Scaloid for sbt](https://github.com/pocorall/hello-scaloid-sbt) (recommended).
-
-**For maven:**
-
-Fork [Hello world of Scaloid project](https://github.com/pocorall/hello-scaloid-maven).
+ * [Hello world of Scaloid for sbt](https://github.com/pocorall/hello-scaloid-sbt) (recommended)
+ * [Hello world of Scaloid for maven](https://github.com/pocorall/hello-scaloid-maven)
+ * [Hello world of Scaloid for gradle](https://github.com/pocorall/hello-scaloid-gradle)
 
 ### Adopting Scaloid for your existing project
 
