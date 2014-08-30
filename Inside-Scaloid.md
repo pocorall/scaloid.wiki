@@ -23,12 +23,12 @@ Use `sbt scaloid:generate` to generate the source code.
 Then all of the files in `src/main/st` folder are processed with the template engine and saved (overwritten) into the `src/main/scala` folder.
 We used [StringTemplate](http://www.stringtemplate.org) to generate the source code.
 
- * Scaloid can be built with Android API level 8 or higher and Scala version 2.10.0 or higher.
+ * Scaloid can be built with Android API level 10 or higher and Scala version 2.10.0 or higher.
 
 ## Pull Requests
 
 * Create topic branches. Don't ask us to pull from your master branch.
 * One pull request per feature. If you want to do more than one thing, send multiple pull requests.
-* Document any change in behaviour. Make sure the README and any other relevant documentation are kept up-to-date.
+* Document any change in behavior. Make sure the README and any other relevant documentation are kept up-to-date.
 
 * Send coherent history. Make sure each individual commit in your pull request is meaningful. If you had to make multiple intermediate commits while developing, please squash them before sending them to us.
