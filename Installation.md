@@ -1,5 +1,5 @@
 - [[Quick start|Installation#quick-start]]
-- [[Import scaloid to your project|Installation#import-scaloid-to-your-project]]
+- [[Add Scaloid dependency to your project|Installation#add-scaloid-dependency-to-your-project]]
 
 ## Quick start
 
@@ -15,7 +15,7 @@ Fork one of this to start a new project:
 
 Before start using Scaloid, *check your project is properly configured with Scala language*.
 
- 1. [Import Scaloid to your project](#import-scaloid-to-your-project)
+ 1. [Add Scaloid dependency to your project](#add-scaloid-dependency-to-your-project)
  1. Declare `import org.scaloid.common._` in your code.
  1. Modify the signature of your classes
   * If your class inherits `Activity`, change it to `SActivity`
@@ -31,7 +31,7 @@ Then, you are ready to use Scaloid.
 #### java.lang.IllegalArgumentException: method ID not in [0, 0xffff]: 65536
 Proguard is not properly setup. Please refer a configuration file from [official template project for sbt](https://github.com/pocorall/hello-scaloid-sbt) and [maven](https://github.com/pocorall/hello-scaloid-maven).
 
-## Import Scaloid to your project
+## Add Scaloid dependency to your project
 
 Scaloid is released to the central maven repository.
 
