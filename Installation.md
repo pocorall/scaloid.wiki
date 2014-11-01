@@ -48,7 +48,7 @@ For maven:
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "3.6-10"
+libraryDependencies += "org.scaloid" %% "scaloid" % "3.6.1-10"
 ```
 
 For Android Studio using gradle:
@@ -56,7 +56,7 @@ For Android Studio using gradle:
 Add this line to your `build.gradle` file:
 
 ```
-compile 'org.scaloid:scaloid_2.11:3.6-10+'
+compile 'org.scaloid:scaloid_2.11:3.6.1-10+'
 ```
 
 ##### Version number
