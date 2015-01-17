@@ -18,7 +18,7 @@
 * [Free tether](https://github.com/thypon/free-tether)
 * [Douban android client](https://github.com/jinntrance/douban-android)
 * [L Camera](https://github.com/PkmX/lcamera)
-* [...more projects using Scaloid in github](https://github.com/search?q=%22import+org.scaloid.common%22&ref=searchresults&type=Code)
+* [...more projects using Scaloid on github](https://github.com/search?q=%22import+org.scaloid.common%22&ref=searchresults&type=Code)
 
 ## Roadmap
 
