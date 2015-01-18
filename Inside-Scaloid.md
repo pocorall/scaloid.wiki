@@ -25,7 +25,7 @@ Use `sbt scaloid:generate` to generate the source code.
 Then all of the files in `src/main/st` folder are processed with the template engine and saved (overwritten) into the `src/main/scala` folder.
 We used [StringTemplate](http://www.stringtemplate.org) to generate the source code.
 
- * Scaloid can be built with Android API level 10 or higher and Scala version 2.10.0 or higher.
+ * Scaloid can be built with Android API level 10 or higher and Scala version 2.11.0 or higher.
 
 ## Pull Requests
 
