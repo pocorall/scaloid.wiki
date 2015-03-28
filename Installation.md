@@ -14,6 +14,7 @@ Fork one of this to start a new project:
 ### Adopting Scaloid for your existing project
 
 Before start using Scaloid, *check your project is properly configured with Scala language*.
+After it is done, you can add Scaloid as follows:
 
  1. [Add Scaloid dependency to your project](#add-scaloid-dependency-to-your-project)
  1. Declare `import org.scaloid.common._` in your code.
