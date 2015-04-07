@@ -23,10 +23,9 @@
 ## Roadmap
 
 * **Cover full Android API versions** <br/>
-  Currently, only API level 8 is supported. Scaloid may not be compiled with below that API level, and new features introduced above that level are not covered.
+  Currently, only API level 10 is supported. Scaloid may not be compiled with below that API level, and new features introduced above that level are not fully covered.
   Some of the features to be covered are:
   1. Fragment
-  1. New system services
   1. Action bar
 
 * **Build an example Android app** <br/>
