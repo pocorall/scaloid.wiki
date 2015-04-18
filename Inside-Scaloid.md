@@ -4,7 +4,7 @@ This section provides basic knowledge for contributors.
 
 #### Prerequisities
  * sbt 0.13.5 or later
- * Android SDK Level 10
+ * Android SDK Level 16
  * Android Support Repository
  * Environment variable ANDROID_HOME
 
@@ -23,9 +23,8 @@ It is simply impossible to manually write and maintain these helpers for every p
 so we generate them automatically with an sbt task.
 Use `sbt scaloid:generate` to generate the source code.
 Then all of the files in `src/main/st` folder are processed with the template engine and saved (overwritten) into the `src/main/scala` folder.
-We used [StringTemplate](http://www.stringtemplate.org) to generate the source code.
 
- * Scaloid can be built with Android API level 10 or higher and Scala version 2.11.0 or higher.
+ * Scaloid can be built with Android API level 16 or higher and Scala version 2.11.0 or higher.
 
 ## Pull Requests
 
