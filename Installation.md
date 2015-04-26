@@ -42,7 +42,7 @@ For maven:
 <dependency>
     <groupId>org.scaloid</groupId>
     <artifactId>scaloid_2.11</artifactId>
-    <version>3.6-10</version>
+    <version>3.6.1-10</version>
 </dependency>
 ```
 
