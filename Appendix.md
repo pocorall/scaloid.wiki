@@ -54,13 +54,13 @@ If some feature of Scaloid is missing, buggy, or if you don't understand how to 
 ##### Is the Scaloid mature enough for production Apps?
 This question is very frequent, but hard to answer, because the 'matureness' is not an objective term. Instead we divide it in several subquestions:
 
-* Blocker bug or API instability that prevents write actual apps *
+* **Blocker bug or API instability that prevents write actual apps**
 There are no serious bug on Scaloid. The basic API is quite stable in these days.
 
-* Reference app that is popular *
+* **Reference app that is popular**
 Scaloid is extensively used [Soundcorset](https://play.google.com/store/apps/details?id=com.soundcorset.client.android), which is downloaded more than million times. It works nice on virtually every kind of Android devices that exists.
 
-* Developer community *
+* **Developer community**
 Not strong, but it is steadily growing. Please refer to the [list of projects that using Scaloid](https://github.com/pocorall/scaloid/wiki/Appendix#list-of-projects-using-scaloid).
 
 
