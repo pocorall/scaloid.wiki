@@ -54,7 +54,7 @@ If some feature of Scaloid is missing, buggy, or if you don't understand how to 
 ##### Is the Scaloid mature enough for production Apps?
 This question is very frequent, but hard to answer, because the 'matureness' is not an objective term. Instead we divide it in several subquestions:
 
-* **Blocker bug or API instability that prevents write actual apps**<br/>
+* **Blocker bug or API instability that prevents writing actual apps**<br/>
 There are no fatal bug on Scaloid. The basic API is quite stable in these days.
 
 * **Reference app that is popular**<br/>
