@@ -58,7 +58,7 @@ This question is very frequent, but hard to answer, because the 'matureness' is 
 There are no fatal bug on Scaloid. The basic API is quite stable in these days.
 
 * **Reference app that is popular**<br/>
-Scaloid is extensively used [Soundcorset](https://play.google.com/store/apps/details?id=com.soundcorset.client.android), which is downloaded more than million times. It works nice on virtually every kind of Android devices that exists.
+Scaloid is extensively used in [Soundcorset](https://play.google.com/store/apps/details?id=com.soundcorset.client.android), which is downloaded more than million times. It works nice on virtually every kind of Android devices that exists.
 
 * **Developer community**<br/>
 Not strong, but it is steadily growing. Please refer to the [list of projects that using Scaloid](https://github.com/pocorall/scaloid/wiki/Appendix#list-of-projects-using-scaloid).
