@@ -51,6 +51,19 @@
 You can always use plain-old Android API within your Scaloid project.
 If some feature of Scaloid is missing, buggy, or if you don't understand how to do it, don't worry, you have always a workaround.
 
+##### Is the Scaloid mature enough for production Apps?
+This question is very frequent, but hard to answer, because the 'matureness' is not an objective term. Instead we divide it in several subquestions:
+
+* Blocker bug or API instability that prevents write actual apps *
+There are no serious bug on Scaloid. The basic API is quite stable in these days.
+
+* Reference app that is popular *
+Scaloid is extensively used [Soundcorset](https://play.google.com/store/apps/details?id=com.soundcorset.client.android), which is downloaded more than million times. It works nice on virtually every kind of Android devices that exists.
+
+* Developer community *
+Not strong, but it is steadily growing. Please refer to the [list of projects that using Scaloid](https://github.com/pocorall/scaloid/wiki/Appendix#list-of-projects-using-scaloid).
+
+
 ##### Why Scala rather than Xtend?
 
 Xtend natively supports 1) converting Java bean style getter/setters into the assignment style 2) automatically shorten the clutters when calling one-method callback interface by converting it into closure-like style. Because these are language features, Xtend users can enjoy these features without any wrapper library. We hope that Scala also adopt these benefits soon.
