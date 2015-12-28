@@ -57,7 +57,7 @@ For Android Studio using gradle:
 Add this line to your `build.gradle` file:
 
 ```
-compile 'org.scaloid:scaloid_2.11:4.0+'
+compile 'org.scaloid:scaloid_2.11:4.1+'
 ```
 
 ##### Version number
