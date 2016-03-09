@@ -42,14 +42,14 @@ For maven:
 <dependency>
     <groupId>org.scaloid</groupId>
     <artifactId>scaloid_2.11</artifactId>
-    <version>4.1</version>
+    <version>4.2</version>
 </dependency>
 ```
 
 For sbt:
 
 ```scala
-libraryDependencies += "org.scaloid" %% "scaloid" % "4.1"
+libraryDependencies += "org.scaloid" %% "scaloid" % "4.2"
 ```
 
 For Android Studio using gradle:
@@ -57,7 +57,7 @@ For Android Studio using gradle:
 Add this line to your `build.gradle` file:
 
 ```
-compile 'org.scaloid:scaloid_2.11:4.1+'
+compile 'org.scaloid:scaloid_2.11:4.2+'
 ```
 
 ##### Version number
