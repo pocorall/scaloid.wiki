@@ -30,8 +30,3 @@ If you want look into inside of Scaloid, this document would be helpful:
 
  * [[Inside Scaloid|Inside-Scaloid]]
  
-### We are hiring!
-The company behind Scaloid, onsquare is hiring Scala developers.
-Employees need to work at onsquare office located at Incheon, Korea.
-Please send us your CV via email if you are interested in working at onsqure.
-pocorall@gmail.com
