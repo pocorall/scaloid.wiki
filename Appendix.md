@@ -42,8 +42,6 @@
 * **Automatically unregister SensorEventListener onStop()**
 * **Support Google services** <br/>
   Including Google Cloud Messaging (GCM)
-* **Google glass?**
-* **iOS??**
 
 ## FAQs about Scaloid
 
@@ -59,9 +57,6 @@ There are no fatal bug on Scaloid. The basic API is quite stable in these days.
 
 * **Reference app that is popular**<br/>
 Scaloid is extensively used in [Soundcorset](https://play.google.com/store/apps/details?id=com.soundcorset.client.android), which is downloaded more than million times. It works nice on virtually every kind of Android devices that exists.
-
-* **Developer community**<br/>
-Not strong, but it is steadily growing. Please refer to the [list of projects that using Scaloid](https://github.com/pocorall/scaloid/wiki/Appendix#list-of-projects-using-scaloid).
 
 
 ##### Why Scala rather than Xtend?
